@@ -1,0 +1,27 @@
+
+# Database credentials
+config/dbconnection.php
+.env
+.env.*
+
+# Composer dependencies
+/vendor/
+
+# Temporary and log files
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+# Local development files
+Path.txt
