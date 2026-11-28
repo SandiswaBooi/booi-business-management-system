@@ -39,6 +39,11 @@
                     Expenses
                 </a>
             </li>
+            <li>
+               <a href="/Business%20Management%20and%20Invoicing%20System/expenses/dashboard.php">
+                    Expense Dashboard
+              </a>
+          </li>
 
             <li>
                 <a href="/Business%20Management%20and%20Invoicing%20System/reports/">
